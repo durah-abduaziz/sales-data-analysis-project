@@ -58,14 +58,23 @@ SALES_DATA_PROJECT
 
 ## Skills Demonstrated
 
-* Data Cleaning
-* Data Analysis
-* Data Visualization
-* KPI Development
-* Business Intelligence
-* Business Insight Generation
-* Python Programming
-* GitHub Project Documentation
+- Data Cleaning
+- Data Analysis
+- Data Visualization
+- KPI Development
+- Business Intelligence
+- Business Insight Generation
+- Python Programming
+- GitHub Project Documentation
+
+
+## Key Findings
+
+- Identified the highest revenue-generating products.
+- Analyzed monthly sales trends.
+- Determined top customers based on revenue contribution.
+- Created visual reports to support business decisions.
+
 
 ## Visualizations
 
@@ -80,3 +89,8 @@ SALES_DATA_PROJECT
 
 ### Category Sales
 ![Category Sales](images/category_sales.png)
+
+
+## Conclusion
+
+This project analyzed sales performance using Python and Pandas to identify sales trends, top-performing products, and valuable customers. The findings can help businesses understand their performance and support data-driven decision-making.
